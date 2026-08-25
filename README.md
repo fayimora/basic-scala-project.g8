@@ -1,9 +1,11 @@
+
+
 This is a [giter8](https://github.com/n8han/giter8) template for generating a new scala project. It comes bundled with:
 
 * `main` and `test` source directories
 * [ScalaTest](http://www.scalatest.org/)
 * [Scalacheck](http://www.scalacheck.org/)
-* SBT configuration for `0.13.7`, `Scala 2.11.5`, and `ScalaTest 2.2.1` dependencies
+* SBT configuration for `0.13.7`, `Scala 2.11.5`, `ScalaTest 2.2.1`, and `ScalaCheck 1.12.1` dependencies
 * project `name`, `organization` and `version` customizable as variables
 
 ## CHANGELOG
@@ -25,4 +27,3 @@ This is a [giter8](https://github.com/n8han/giter8) template for generating a ne
 * Scalatest 1.9.1 for testing
 * Sbt 0.12.4
 * Scala 2.10.2
-
